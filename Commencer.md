@@ -50,7 +50,3 @@ Cela devrait suffire pour lancer CGSIM en mode de développement avec les config
 Si vous êtes un développeur expérimenté ou si vous souhaitez en savoir plus sur la configuration avancée, nous vous conseillons de consulter la documentation technique dans les sections suivantes.
 
 Vous pouvez également trouver des informations détaillées sur l'utilisation des outils comme Docker et Docker-Compose dans la section **Installation** du Wiki.
-
----
-
-Cela pourrait être un bon point de départ. Si tu veux que l'on complète ou modifie certains aspects, n'hésite pas à me le faire savoir. 😊
