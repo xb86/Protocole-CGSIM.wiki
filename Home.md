@@ -1,1 +1,1 @@
-Welcome to the Protocole-CGSIM wiki!
+Aller a la page Bienvenue !
